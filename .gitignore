@@ -1,0 +1,9 @@
+.DS_Store
+output/*
+!output/.gitkeep
+culture/monitor/digest-*.md
+culture/monitor/scan-log.txt
+culture/monitor/alerts.md
+culture/monitor/tracking.md
+.claude/
+*.tmp
